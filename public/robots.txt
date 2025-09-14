@@ -1,0 +1,25 @@
+
+# PG Management System
+# Disallow all crawling for sensitive areas
+User-agent: *
+Disallow: /login
+Disallow: /settings
+Disallow: /support/tickets
+Disallow: /api/
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /tenant-fees
+Disallow: /finances
+Disallow: /rooms
+
+# Allow public areas only
+Allow: /
+Allow: /about
+Allow: /contact
+Allow: /public
+Allow: /support
+Allow: /terms
+Allow: /privacy
+
+# Sitemap location
+Sitemap: https://pgmanagementsystem.com/sitemap.xml
